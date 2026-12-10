@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""The One-Sentence Dev Horror Story — make.fun entry.
+
+Writes exactly one sentence (193 characters) to /output/entry.txt.
+Deterministic: no clock, no randomness, no network.
+"""
+
+import os
+
+ENTRY = (
+    "The pager stayed silent for eleven months, so nobody noticed "
+    "the alerting pipeline had died on a Tuesday, and the first warning "
+    "came from a customer whose checkout had been failing since March."
+)
+
+
+def main() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
