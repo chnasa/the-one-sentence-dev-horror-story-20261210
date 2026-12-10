@@ -8,9 +8,10 @@ Deterministic: no clock, no randomness, no network.
 import os
 
 ENTRY = (
-    "The pager stayed silent for eleven months, so nobody noticed "
-    "the alerting pipeline had died on a Tuesday, and the first warning "
-    "came when a customer found 41,000 checkouts had failed since March."
+    "The pager stayed silent for 11 months, so nobody noticed "
+    "the alerting pipeline had died, and the first warning "
+    "came when a customer found 41,000 checkouts worth $2 million "
+    "had failed since March."
 )
 
 
